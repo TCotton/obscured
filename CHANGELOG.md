@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 
+## [2.0.7] - 2026-05-27
+
+### Added
+- Node.js 24.x support in CI/CD test matrix
+
+### Changed
+- Updated `@biomejs/biome` to 2.3.15
+- Updated `@vitest/browser` and `@vitest/browser-playwright` to 4.1.7
+- Updated `playwright` to 1.60.0
+- Updated `vitest` to 4.1.7
+- Bumped dependency workflow Node.js version from 20 to 22
+- Fixed export order in `src/index.ts` to satisfy Biome linter rules
+
 ## [2.0.6] - 2026-02-15
 
 ### Added
